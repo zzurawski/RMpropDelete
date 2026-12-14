@@ -1,0 +1,21 @@
+{
+  "name": "rmpropdelete",
+  "version": "1.0.0",
+  "description": "a program that can delete Properties utilizing the API but breaking the sequence up to run as background process",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.22.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7"
+  }
+}
